@@ -1,0 +1,9 @@
+main:
+  - title: "Home"
+    url: /
+  - title: "iOS Experience"
+    url: /ios-experience/
+  - title: "Resume"
+    url: /resume/
+  - title: "About"
+    url: /about/

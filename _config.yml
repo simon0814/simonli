@@ -1,5 +1,51 @@
 title: Simon Li
-description: Senior iOS Engineer
-remote_theme: mmistakes/minimal-mistakes
+name: Simon Li
+description: Senior iOS Engineer building thoughtful native iOS products.
+locale: "en-AU"
+url: ""
+baseurl: ""
+repository: "simonli/simonli"
+remote_theme: "mmistakes/minimal-mistakes@4.28.0"
+minimal_mistakes_skin: "air"
+masthead_title: "Simon Li"
+
 plugins:
   - jekyll-include-cache
+
+author:
+  name: "Simon Li"
+  bio: "Senior iOS Engineer with experience across banking, education, and enterprise mobile apps."
+  location: "Sydney, Australia"
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/simonshiaoli/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/simon0814"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:simon.shiaoli@gmail.com"
+
+footer:
+  links:
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/simonshiaoli/"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/simon0814"
+    - label: "Email"
+      icon: "fas fa-fw fa-envelope-square"
+      url: "mailto:simon.shiaoli@gmail.com"
+    - label: "Sydney, Australia"
+      icon: "fas fa-fw fa-location-dot"
+      
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: single
+      author_profile: true

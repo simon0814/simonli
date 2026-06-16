@@ -1,5 +1,3 @@
----
-layout: page
 title: ING Case Study
 permalink: /ing/
 ---

@@ -1,5 +1,3 @@
----
-layout: page
 title: CQU / MoveMentor
 permalink: /cqu/
 ---

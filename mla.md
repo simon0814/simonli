@@ -1,5 +1,3 @@
----
-layout: page
 title: MLA Case Study
 permalink: /mla/
 ---
